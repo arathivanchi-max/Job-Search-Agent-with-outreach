@@ -1,0 +1,25 @@
+role:
+  - "Staff Software Engineer"
+location:
+  - "San Francisco Bay Area"
+  - "Remote"
+target_companies: []          # leave empty to search all companies
+salary_min:
+  - "150k"
+skills:
+  - "C++"
+  - "Embedded Linux"
+  - "AI"
+resume_summary: >
+  Your background summary used to personalise outreach messages.
+
+job_boards:
+  - name: "LinkedIn Jobs"
+    url: "https://www.linkedin.com/jobs/search/"
+    site_query: "site:linkedin.com/jobs"
+
+outreach_style: "email"       # "email" or "linkedin"
+top_n: 3                      # number of outreach messages to generate
+min_results: 5                # keep searching until this many roles found
+max_iterations: 3             # hard cap on search rounds
+planner_model: "claude-sonnet-4-6"
