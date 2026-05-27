@@ -1,4 +1,4 @@
-# Job Search Agent
+# Job Search Agent with Outreach
 
 An agentic job search tool powered by Claude. It searches job boards, filters and extracts matching listings, and generates personalised outreach messages — all driven by a single `config.yaml`.
 
